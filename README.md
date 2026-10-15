@@ -2,7 +2,7 @@
 
 **The Kafka GUI client and desktop IDE.**
 
-Debug faster. Close the gap between prod and dev.<br>
+Debug fast. Replay locally.<br>
 Intuitive. Simple. Elegant.
 
 Free plan available · No account required · No app telemetry
@@ -12,16 +12,18 @@ Free plan available · No account required · No app telemetry
 ![Latest release](https://img.shields.io/github/v/release/kafma-app/kafma?label=latest&color=7c3aed)
 ![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-6b7094)
 
-![Kafma — Kafka GUI client and desktop IDE showing the message console](.github/assets/kafma-hero.png)
+[![Watch the 30-second Kafma demo on YouTube: the Kafka console with Avro messages, a loop producer, and forwarding to a local cluster](.github/assets/kafma-demo.png)](https://www.youtube.com/watch?v=siQyhcAjebU)
 
+Watch: [Kafka GUI in 30 Seconds](https://www.youtube.com/watch?v=siQyhcAjebU)<br>
 Read: [A New Kafka Viewer for a Better Debugging Workflow](https://kafma.app/blog/kafka-viewer-debugging-workflow)
 
 ## What's inside
 
-- **[Kafka Console](https://kafma.app/features/kafka-console)** — Produce, consume, and inspect messages in one workspace. Send batches, run loops, or produce from a file. Auto-decode Avro and Protobuf, then replay or export messages.
-- **[Kafka Schema Explorer](https://kafma.app/features/kafka-schema-registry)** — Browse, register, and evolve Avro, Protobuf, and JSON schemas. Preview draft changes as you type. Generate mock payloads or validate JSON against any registered version.
+- **[Kafka Console](https://kafma.app/features/kafka-console)** — Produce, consume, and inspect messages in one workspace. Send batches, run loops, or produce from a file. Auto-decode Avro and Protobuf, then replay, forward to another cluster, or export messages.
+- **[Kafka Schema Explorer](https://kafma.app/features/kafka-schema-registry)** — Browse, register, and evolve Avro, Protobuf, and JSON schemas. Preview draft changes as you type. Generate mock payloads or validate JSON against any registered version. Works with Confluent-compatible registries and AWS Glue Schema Registry.
 - **[Kafka Data Clone](https://kafma.app/features/kafka-data-clone)** — Copy a topic's settings, schemas, and messages between clusters. Mask sensitive fields during the copy. The source stays read-only.
 - **[Kafka Consumer Inspector](https://kafma.app/features/kafka-consumer-groups)** — Track consumer lag by group, topic, and partition. Inspect members and assignments, then reset offsets or remove stale groups.
+- **[Kafka Connect Manager](https://kafma.app/features/kafka-connect)** — Create, configure, and troubleshoot source and sink connectors. Kafka Connect validates every change before it applies. See why tasks fail, restart only the failed ones, and check source offsets and sink lag.
 - **Topics and brokers** — Manage topics and browse configuration with an Overrides-only view.
 - **Access control** — Browse Kafka ACLs read-only and simulate access against the rules visible through the Kafka Admin API.
 - **Operational safety** — Read-only cluster connections, typed confirmation before cloning into production, and rollback of supported changes from the Activity Log.
